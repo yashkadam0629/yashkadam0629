@@ -5,6 +5,11 @@
 </p>
 
 <p align="center">
+  <a href="https://yashkadam0629.github.io"><img src="https://img.shields.io/badge/Portfolio-yashkadam0629.github.io-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <br><sub>Watch my top 5 projects running: DevForge AI · AIOps Sentinel · DataSentinel AI · AEGIS · LifeOS AI</sub>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI">
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?logo=langchain&logoColor=white" alt="LangGraph">
